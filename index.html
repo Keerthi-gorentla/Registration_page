@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Reg Page</title>
+    <link
+      rel="icon"
+      href="https://cdn-icons-png.flaticon.com/128/18775/18775856.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Course Registration From</h1>
+    <fieldset>
+      <legend>Personal Details</legend>
+      <form onsubmit="showMessage()">
+        <table>
+          <tr>
+            <td><label for="fname">First Name</label></td>
+            <td>
+              <input
+                type="text"
+                placeholder="Ex:Name"
+                maxlength="15"
+                name="fname"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Lname">Last Name</label></td>
+            <td>
+              <input
+                type="text"
+                placeholder="Ex:Surname"
+                maxlength="10"
+                name="Lname"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="mbn">Mobile Number</label></td>
+            <td>
+              <input
+                type="text"
+                placeholder="Ex:9876543223"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                title="Enter exactly 10 digits"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email">Email</label></td>
+            <td>
+              <input
+                type="email"
+                placeholder="name@gmail.com"
+                name="email"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="password">Password</label></td>
+            <td>
+              <input
+                type="password"
+                pattern="^(?=.*[A-Z])(?=.*[@#$%^&+=!]).{8,}$"
+                title="Password must contain at least 1 uppercase letter, 1 special character, and be at least 8 characters long"
+                placeholder="Ex:password"
+                name="password"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="cpassword">Confirm Password</label></td>
+            <td>
+              <input
+                type="password"
+                placeholder="Same as password"
+                name="cpassword"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="dob"> Date of Birth</label></td>
+            <td><input type="date" name="dob" required /></td>
+          </tr>
+          <tr>
+            <td><label for="age">Age</label></td>
+            <td><input type="number" min="18" max="30" name="age" /></td>
+          </tr>
+          <tr>
+            <td><label for="Gender">Gender</label></td>
+            <td>
+              <input type="radio" name="Gender" value="Male" /><label
+                >Male</label
+              >
+              <input type="radio" name="Gender" value="Female" /><label
+                >Female</label
+              >
+              <input type="radio" name="Gender" value="Other" /><label
+                >Other</label
+              >
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Country">Select Country</label></td>
+            <td>
+              <select>
+                <option selected>Select Country</option>
+                <option value="Australia">Australia</option>
+                <option value="Canada">Canada</option>
+                <option value="India">India</option>
+                <option value="Japan">Japan</option>
+                <option value="United States">United States</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="pic">Upload Picture</label></td>
+            <td><input type="file" required name="pic" /></td>
+          </tr>
+        </table>
+        <button type="submit">CLICK</button>
+      </form>
+    </fieldset>
+    <script>
+      function showMessage() {
+        alert("Form submitted successfully!");
+      }
+    </script>
+  </body>
+</html>

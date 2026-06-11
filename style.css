@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+h1 {
+  background-color: rgba(87, 5, 180, 0.556);
+  text-align: center;
+  padding: 25px;
+  width: 500px;
+  border-radius: 15px;
+  border: 2px solid rgb(59, 10, 235);
+  margin: 15px auto;
+}
+body {
+  color: aliceblue;
+  background-color: black;
+}
+form {
+  width: 500px;
+  margin: 0px auto;
+}
+fieldset {
+  width: 500px;
+  margin: 0px auto;
+  padding: 30px;
+  background-color: rgba(87, 5, 180, 0.556);
+  border-radius: 15px;
+}
+legend {
+  background-color: blueviolet;
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="number"],
+input[type="file"],
+select {
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  color: black;
+  letter-spacing: 1px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 500;
+}
+input:required {
+  border: 2px solid red;
+}
+input:optional {
+  border: 2px dashed;
+}
+input[type="radio"]:checked {
+  height: 20px;
+  width: 20px;
+  margin-bottom: 24px;
+  padding: 10px;
+}
+button {
+  margin: 20px auto;
+  width: 25%;
+  padding: 14px;
+  border: none;
+  border-radius: 4px;
+  background: linear-gradient(to right, #000a12, #5e07b6);
+  color: aliceblue;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
